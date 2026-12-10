@@ -129,7 +129,7 @@ Other API-shape notes:
   upload rings; game scenes render on desktop wgpu-native.
 - **M3 - browser:** Emscripten target, `video_web.c` canvas presentation, Asyncify restructure,
   IDBFS saves, input (keyboard/gamepad API), audio via WebAudio (SDL2-audio under Emscripten).
-  Deploy to surge as a static page. Single-threaded confirmed (no SAB) so no COOP/COEP needed.
+  Target: local use in Ash's own browser only (steering, 2026-12-10) - serve locally; a surge static deploy stays optional. Single-threaded confirmed (no SAB) so no COOP/COEP needed.
 - **M4 (optional):** texture packs, FSR upscale pass in WGSL, layout options, save export UI.
 
 ## Dependencies (all base-tier adoption, permissive licences)
