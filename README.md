@@ -1,3 +1,5 @@
+> **Fork note (azjhf-dev, 2026-12-10):** `main` tracks upstream [gminustwo/3DNewLand](https://github.com/gminustwo/3DNewLand) (GPL-2.0). This fork hosts the WebGPU browser port: design at `docs/WEBGPU_PORT.md`, work on the `webgpu-port` branch. Single-threaded Emscripten target (no SharedArrayBuffer) so it can live on static surge.sh hosting; saves in IndexedDB. Long-horizon project, no rush.
+
 # 3DNewLand
 
 [![release](https://img.shields.io/github/v/release/gminustwo/3DNewLand?filter=v%2A&sort=semver&display_name=tag&label=release&color=orange)](https://github.com/gminustwo/3DNewLand/releases/latest)
